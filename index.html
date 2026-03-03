@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Circular Notification Filter</title>
+
+<style>
+
+body {
+    background-image: url("https://img.freepik.com/premium-photo/clean-minimalist-digital-background-with-email-marketing-elements-enhanced-customer-engagement_1326207-10719.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    padding-left: 80px; /* left space */
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; /* LEFT ALIGN */
+}
+
+/* Animation */
+@keyframes slideFade {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Title on background */
+.title {
+    color: black;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 8px black;
+    animation: slideFade 1s ease-out;
+}
+
+/* Form box */
+.container {
+    background: rgba(135,206,235,0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    width: 450px;
+    animation: slideFade 1.2s ease-out;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+label {
+    width: 180px;
+    font-weight: bold;
+}
+
+input {
+    padding: 8px;
+    width: 200px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+/* Input glow */
+input:focus {
+    outline: none;
+    border-color: royalblue;
+    box-shadow: 0 0 8px royalblue;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover animation */
+button:hover {
+    background-color: darkblue;
+    transform: scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Title on Background -->
+<div class="title">
+    COLLEGE MAIL FILTER
+</div>
+
+<!-- Form Box -->
+<div class="container">
+    <form>
+
+        <div class="form-group">
+            <label>College Email Domain :</label>
+            <input type="text" placeholder="@esec.ac.in" required>
+        </div>
+
+        <div class="form-group">
+            <label>Important Keywords :</label>
+            <input type="text" placeholder="Exam, Circular, Fee, Holiday" required>
+        </div>
+
+        <div class="form-group">
+            <label>Telegram Bot Token :</label>
+            <input type="text" placeholder="Enter your bot token" required>
+        </div>
+
+        <div class="form-group">
+            <label>Telegram Chat ID :</label>
+            <input type="text" placeholder="Enter your chat ID" required>
+        </div>
+
+        <button type="submit">Start Automation</button>
+
+    </form>
+</div>
+
+</body>
+</html>
